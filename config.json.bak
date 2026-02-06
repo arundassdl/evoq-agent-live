@@ -1,0 +1,13 @@
+{
+    "benches_directory": "/home/frappe/benches",
+    "db_port": 3306,
+    "gunicorn_workers": 2,
+    "name": "crm.evoq.app",
+    "nginx_directory": "/home/frappe/agent/nginx",
+    "press_url": "https://frappecloud.com",
+    "redis_port": 25025,
+    "tls_directory": "/home/frappe/agent/tls",
+    "user": "frappe",
+    "web_port": 25052,
+    "workers": 2
+}

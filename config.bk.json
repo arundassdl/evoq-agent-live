@@ -1,0 +1,18 @@
+{
+    "access_token": "$pbkdf2-sha256$29000$/j/n3BsDwLj3PkcoZWzN2Q$6cB7mR5FFbRlhpktmAB5AZvqySotsPToV4BuJSb2HT4",
+    "benches_directory": "/home/frappe/benches",
+    "db_port": 3306,
+    "domain": "evoq.app",
+    "gunicorn_workers": 2,
+    "name": "agent.evoq.app",
+    "nginx_directory": "/home/frappe/agent/nginx",
+    "press_url": "https://evoq.app",
+    "redis_port": 25025,
+    "tls_directory": "/home/frappe/agent/tls",
+    "user": "frappe",
+    "web_port": 25052,
+    "workers": 2,
+    "server_url": "https://evoq.app",
+    "server_name": "crm.evoq.app",
+    "password": "32ac2cbaeb6a5fdd367fced4ce1a29ad"
+}
